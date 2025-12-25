@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EquipmentScrolling", "EquipmentScrolling\EquipmentScrolling.csproj", "{3579A61A-E69D-46D0-90AE-F0ACF1C1D37C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3579A61A-E69D-46D0-90AE-F0ACF1C1D37C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3579A61A-E69D-46D0-90AE-F0ACF1C1D37C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3579A61A-E69D-46D0-90AE-F0ACF1C1D37C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3579A61A-E69D-46D0-90AE-F0ACF1C1D37C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
